@@ -39,5 +39,6 @@ module firebase [system] {
   module storage {
     header "FirebaseStorage.hh"
     export *
+    link "firebase_storage"
   }
 }
